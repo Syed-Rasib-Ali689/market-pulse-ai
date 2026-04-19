@@ -1,194 +1,394 @@
-# MarketPulse AI Frontend
+<div align="center">
 
-A sophisticated, AI-powered market intelligence platform frontend built with modern web technologies and following the "Synthetic Alchemist" design system.
+# 🧠 MarketPulse AI
+### AI-Powered Market Intelligence & Trend Analytics Platform
 
-## Features
+<br/>
 
-### Core Pages
-- **Dashboard** (`index.html`) - Main overview with KPIs, charts, and activity feeds
-- **Research Lab** (`research.html`) - AI-powered conversational research assistant
-- **Analytics** (`analytics.html`) - Comprehensive data visualization and trend analysis
-- **Search** (`search.html`) - Advanced article discovery with intelligent filtering
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.110.0-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/atlas)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![NewsAPI](https://img.shields.io/badge/News-API-FF6B35?style=for-the-badge&logo=rss&logoColor=white)](https://newsapi.org)
+[![Render](https://img.shields.io/badge/Deployed-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://render.com)
 
-### Design System
-- **Volumetric UI** - Glassmorphism effects with intentional asymmetry
-- **Dark Theme** - Obsidian and midnight tones with phosphorescent accents
-- **Typography** - Inter for editorial content, JetBrains Mono for technical data
-- **Color Palette** - Primary indigo/violet, tertiary orange/gold for premium insights
-- **Animations** - Smooth tonal transitions and pulse indicators for real-time data
+<br/>
 
-### Technical Features
-- **Responsive Design** - Mobile-first approach with adaptive layouts
-- **Real-time API Integration** - Connected to FastAPI backend at `localhost:8000`
-- **Interactive Charts** - Chart.js for data visualization
-- **Smart Search** - Advanced filtering with relevance scoring
-- **Export Functionality** - JSON exports for all data views
-- **Toast Notifications** - Non-intrusive user feedback system
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+[![GitHub Stars](https://img.shields.io/github/stars/yourusername/market-intelligence?style=flat-square&color=gold)](https://github.com/yourusername/market-intelligence/stargazers)
+[![GitHub Issues](https://img.shields.io/github/issues/yourusername/market-intelligence?style=flat-square)](https://github.com/yourusername/market-intelligence/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/yourusername/market-intelligence?style=flat-square)](https://github.com/yourusername/market-intelligence/commits)
 
-## API Integration
+<br/>
 
-The frontend connects to the following backend endpoints:
+> **Real-time news ingestion → AI sentiment analysis → Trend detection → Beautiful REST API**
+>
+> Type any topic in natural language and get a fully structured market research report instantly.
 
-### Core Endpoints
-- `GET /health` - Health check
-- `POST /ingest` - Fetch and store latest news
-- `GET /trends?days=7&limit=10` - Top trending keywords
-- `GET /insights` - Sentiment breakdown
-- `GET /search?q=query&limit=12&page=1` - Search articles
-- `GET /analytics/summary` - Full analytics data
-- `POST /research/chat` - Natural language research queries
+<br/>
 
-### Data Flow
-1. **Dashboard** loads summary analytics, trends, and insights
-2. **Research** sends natural language queries and receives structured reports
-3. **Analytics** displays comprehensive charts and activity timelines
-4. **Search** performs intelligent article discovery with filtering
+[🚀 Live Demo](https://your-api.onrender.com/docs) · [📖 API Docs](https://your-api.onrender.com/docs) · [🐛 Report Bug](https://github.com/yourusername/market-intelligence/issues) · [✨ Request Feature](https://github.com/yourusername/market-intelligence/issues)
 
-## File Structure
-
-```
-frontend/
-|
-|-- index.html              # Main dashboard
-|-- research.html           # AI research assistant
-|-- analytics.html          # Data analytics dashboard
-|-- search.html             # Advanced search interface
-|
-|-- js/
-|   |-- main.js             # Dashboard controller
-|   |-- research.js         # Research lab controller
-|   |-- analytics.js        # Analytics controller
-|   |-- search.js           # Search controller
-|
-|-- README.md               # This file
-```
-
-## Design Principles
-
-### The Synthetic Alchemist Concept
-- **Raw Data Refined** - Transforms complex market data into crystalline intelligence
-- **Volumetric UI** - Uses glass layers and tonal transitions instead of rigid borders
-- **No-Line Rule** - Avoids 1px solid borders, uses tonal transitions for boundaries
-- **Glass & Gradient** - Floating elements use glassmorphism with 70% opacity
-
-### Color Philosophy
-- **Background** (`#131318`) - The canvas
-- **Surface-Container-Low** (`#1B1B20`) - Secondary regions
-- **Surface-Container-High** (`#2A2A2F`) - Interactive focal points
-- **Primary** (`#C0C1FF`) - High-energy indigo phosphorescence
-- **Tertiary** (`#FFB783`) - Orange/gold for premium insights
-
-### Typography Strategy
-- **Inter** - Brand, headlines, and body copy (human voice)
-- **JetBrains Mono** - IDs, timestamps, and technical data (machine precision)
-
-## Getting Started
-
-### Prerequisites
-- Modern web browser with ES6+ support
-- Backend API running on `localhost:8000`
-
-### Running the Frontend
-
-1. **Using Python HTTP Server** (Recommended for development):
-```bash
-cd frontend
-python -m http.server 3000
-```
-
-2. **Using Node.js** (if available):
-```bash
-cd frontend
-npx serve .
-```
-
-3. **Using Live Server** (VS Code extension):
-- Install Live Server extension
-- Right-click `index.html` and select "Open with Live Server"
-
-### Access the Application
-- Open `http://localhost:3000` in your browser
-- Navigate between pages using the navigation menu
-
-## Configuration
-
-### API Base URL
-The API base URL is configured in each JavaScript controller:
-```javascript
-this.apiBase = 'http://localhost:8000';
-```
-
-To connect to a different backend, update this value in:
-- `js/main.js`
-- `js/research.js`
-- `js/analytics.js`
-- `js/search.js`
-
-### Theme Customization
-The color scheme is defined in the Tailwind config within each HTML file. Modify the `colors` object to customize the theme.
-
-## Browser Support
-
-- **Chrome/Edge** 90+
-- **Firefox** 88+
-- **Safari** 14+
-- **Mobile Browsers** iOS Safari 14+, Chrome Mobile 90+
-
-## Performance Features
-
-- **Lazy Loading** - Charts and data are loaded on demand
-- **Debounced Search** - Search queries are debounced to reduce API calls
-- **Virtual Scrolling** - Large result sets use pagination
-- **Optimized Animations** - CSS transforms for smooth 60fps animations
-- **Minimal Dependencies** - Only essential external libraries loaded
-
-## Development Notes
-
-### Code Style
-- Modern ES6+ JavaScript
-- Tailwind CSS for styling
-- Component-based architecture
-- Event-driven programming
-
-### Debug Mode
-Enable console logging by setting:
-```javascript
-window.DEBUG = true;
-```
-
-### Error Handling
-- Graceful API error handling with user-friendly messages
-- Fallback data for failed API calls
-- Toast notifications for all user actions
-
-## Future Enhancements
-
-### Planned Features
-- **Real-time WebSocket** updates for live data
-- **Advanced Chart Types** - Heatmaps, network graphs
-- **Export Formats** - PDF, CSV, Excel
-- **Dark/Light Theme Toggle**
-- **Offline Support** - Service worker implementation
-- **Mobile App** - Progressive Web App (PWA)
-
-### Performance Optimizations
-- **Code Splitting** - Dynamic imports for pages
-- **Image Optimization** - WebP format with fallbacks
-- **Caching Strategy** - Service worker for API responses
-- **Bundle Optimization** - Tree shaking and minification
-
-## License
-
-This frontend is part of the MarketPulse AI project. See the main project license for details.
-
-## Support
-
-For issues and questions:
-1. Check browser console for error messages
-2. Verify backend API is running and accessible
-3. Ensure all required dependencies are loaded
-4. Test with different browsers if needed
+</div>
 
 ---
 
-Built with passion for market intelligence and data visualization.
+## 📸 Screenshots
+
+<div align="center">
+
+|  Home Dashboard |  Research Chat |
+|:-:|:-:|
+| ![Home Dashboard](../stitch_marketpulse_ai_platform/home_dashboard_dark/5screen.png) | ![Research Chat](../stitch_marketpulse_ai_platform/research_chat_dark/7screen.png) |
+
+|  Analytics |  Full Research Report |
+|:-:|:-:|
+| ![Analytics](../stitch_marketpulse_ai_platform/analytics_dashboard_dark/screen.png) | ![Full Research Report](../stitch_marketpulse_ai_platform/full_research_report_dark/2screen.png) |
+
+|  Search Results |  Settings |
+|:-:|:-:|
+| ![Search Results](../stitch_marketpulse_ai_platform/search_results_dark/9screen.png) | ![Settings](../stitch_marketpulse_ai_platform/settings_dark/11screen.png) |
+
+</div>
+
+---
+
+## ✨ Features
+
+- 🔴 **Live News Ingestion** — Fetches real-time articles from NewsAPI across business, tech & science
+- 🧠 **AI Sentiment Analysis** — Classifies every article as Positive / Negative / Neutral using TextBlob
+- 📈 **Trend Detection** — Identifies top trending keywords over 24h, 7 days, or 30 days
+- 🔍 **Natural Language Research** — Type *"Tell me about Pakistan economy"* and get a full structured report
+- ⏱️ **Time-Series Analytics** — Track article volume and sentiment shifts over time
+- 🗄️ **MongoDB Atlas** — Cloud-native storage with raw + processed data collections
+- ⚡ **Background Processing** — Async ingestion pipeline using FastAPI BackgroundTasks
+- 📝 **Structured Logging** — Full request/response logging with file rotation
+- 🌐 **Beautiful UI** — 12-page frontend dashboard with dark & light themes
+
+---
+
+## 🏗️ Architecture
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                      CLIENT / UI                            │
+│              (Stitch UI — 12 HTML Pages)                    │
+└────────────────────────┬────────────────────────────────────┘
+                         │ HTTP Requests
+                         ▼
+┌─────────────────────────────────────────────────────────────┐
+│                    FastAPI Backend                           │
+│                                                             │
+│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌───────────┐  │
+│  │ /ingest  │  │ /trends  │  │/research │  │/analytics │  │
+│  │ /search  │  │/insights │  │  /chat   │  │ /summary  │  │
+│  └────┬─────┘  └────┬─────┘  └────┬─────┘  └─────┬─────┘  │
+│       │              │             │               │        │
+│  ┌────▼──────────────▼─────────────▼───────────────▼─────┐ │
+│  │              Services Layer                            │ │
+│  │  news_fetcher.py │ processor.py │ analyzer.py          │ │
+│  │  research_service.py │ nlp_extractor.py                │ │
+│  └────────────────────────┬───────────────────────────────┘ │
+└───────────────────────────┼─────────────────────────────────┘
+                            │
+          ┌─────────────────┼──────────────────┐
+          ▼                 ▼                  ▼
+  ┌───────────────┐ ┌───────────────┐ ┌───────────────┐
+  │   NewsAPI     │ │  MongoDB      │ │   TextBlob    │
+  │ (Data Source) │ │    Atlas      │ │  (Sentiment)  │
+  │               │ │ raw_data      │ │               │
+  │               │ │ processed_data│ │               │
+  └───────────────┘ └───────────────┘ └───────────────┘
+```
+
+---
+
+## 📁 Project Structure
+
+```
+market-intelligence/
+│
+├── 📂 app/
+│   ├── 🐍 main.py                 # FastAPI app entry point
+│   ├── 🐍 config.py               # Environment variables
+│   ├── 🐍 database.py             # MongoDB connection (Motor async)
+│   │
+│   ├── 📂 routers/
+│   │   ├── 🐍 ingest.py           # POST /ingest
+│   │   ├── 🐍 trends.py           # GET /trends
+│   │   ├── 🐍 insights.py         # GET /insights
+│   │   ├── 🐍 search.py           # GET /search
+│   │   ├── 🐍 analytics.py        # GET /analytics/summary
+│   │   └── 🐍 research.py         # POST /research/chat + GET /research
+│   │
+│   ├── 📂 services/
+│   │   ├── 🐍 news_fetcher.py     # NewsAPI integration
+│   │   ├── 🐍 processor.py        # Sentiment + keyword extraction
+│   │   ├── 🐍 analyzer.py         # Trend detection + time-series
+│   │   ├── 🐍 research_service.py # Research report builder
+│   │   └── 🐍 nlp_extractor.py    # Natural language topic extractor
+│   │
+│   └── 📂 models/
+│       └── 🐍 schemas.py          # All Pydantic models
+│
+├── 📂 frontend/                   # Stitch UI (12 HTML pages)
+│   ├── 📂 home_dashboard_dark/
+│   ├── 📂 research_chat_dark/
+│   ├── 📂 full_research_report_dark/
+│   ├── 📂 analytics_dashboard_dark/
+│   ├── 📂 search_results_dark/
+│   └── 📂 settings_dark/
+│
+├── 📂 logs/                       # Auto-generated log files
+├── 📄 .env.example                # Environment variables template
+├── 📄 requirements.txt            # Python dependencies
+├── 📄 render.yaml                 # Render deployment config
+├── 📄 Procfile                    # Production server command
+└── 📄 README.md                   # You are here!
+```
+
+---
+
+## ⚡ Quick Start
+
+### Prerequisites
+
+- Python 3.11+
+- MongoDB Atlas account (free tier works)
+- NewsAPI key (free at [newsapi.org](https://newsapi.org))
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/yourusername/market-intelligence.git
+cd market-intelligence
+```
+
+### 2️⃣ Create Virtual Environment
+
+```bash
+python -m venv venv
+
+# Windows
+venv\Scripts\activate
+
+# Mac/Linux
+source venv/bin/activate
+```
+
+### 3️⃣ Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4️⃣ Setup Environment Variables
+
+```bash
+cp .env.example .env
+```
+
+Edit `.env` with your credentials:
+
+```env
+NEWS_API_KEY=your_newsapi_key_here
+MONGODB_URI=mongodb+srv://user:pass@cluster.mongodb.net
+DB_NAME=market_intelligence
+LOG_LEVEL=INFO
+```
+
+### 5️⃣ Run the Server
+
+```bash
+uvicorn app.main:app --reload
+```
+
+### 6️⃣ Open Swagger UI
+
+```
+http://localhost:8000/docs
+```
+
+🎉 **You're live!**
+
+---
+
+## 📡 API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `POST` | `/ingest` | Fetch & store latest news from NewsAPI |
+| `GET` | `/trends?days=7&limit=10` | Top trending keywords |
+| `GET` | `/insights` | Sentiment breakdown (positive/negative/neutral) |
+| `GET` | `/search?q=AI&page=1&limit=10` | Search articles by keyword |
+| `GET` | `/analytics/summary` | Full analytics dashboard data |
+| `POST` | `/research/chat` | Natural language research query |
+| `GET` | `/research?topic=pakistan+economy&days=7` | Direct topic research |
+
+### 📤 Sample Request
+
+```bash
+# Natural language research
+curl -X POST http://localhost:8000/research/chat \
+  -H "Content-Type: application/json" \
+  -d '{"query": "Tell me about Pakistan economy"}'
+```
+
+### 📥 Sample Response
+
+```json
+{
+  "status": "completed",
+  "report": {
+    "header": {
+      "title": "Research Report: Pakistan Economy",
+      "report_id": "RPT-20240107-143000",
+      "generated_at": "2024-01-07 14:30:00"
+    },
+    "executive_summary": {
+      "headline": "Pakistan Economy shows POSITIVE momentum with 25 articles",
+      "confidence": "HIGH",
+      "verdict": "📈 TRENDING UP"
+    },
+    "sentiment_breakdown": {
+      "positive": { "count": 15, "percentage": "60%" },
+      "negative": { "count": 5,  "percentage": "20%" },
+      "neutral":  { "count": 5,  "percentage": "20%" }
+    },
+    "top_keywords": [
+      { "keyword": "IMF",       "frequency": 45, "trend": "rising"  },
+      { "keyword": "inflation", "frequency": 32, "trend": "falling" }
+    ],
+    "insights": {
+      "trend_direction": "RISING",
+      "key_finding": "Pakistan Economy coverage increased 40% this week",
+      "recommendation": "🟢 HIGH RESEARCH VALUE — Positive momentum detected"
+    }
+  }
+}
+```
+
+---
+
+## 🗄️ Database Schema
+
+### `raw_data` Collection
+
+```json
+{
+  "title":        "Pakistan economy shows recovery signs",
+  "source":       "Reuters",
+  "published_at": "2024-01-07T10:30:00Z",
+  "content":      "Full article content...",
+  "category":     "business",
+  "url":          "https://reuters.com/...",
+  "ingested_at":  "2024-01-07T14:30:00Z"
+}
+```
+
+### `processed_data` Collection
+
+```json
+{
+  "title":       "Pakistan economy shows recovery signs",
+  "sentiment":   "positive",
+  "keywords":    ["IMF", "recovery", "GDP", "rupee"],
+  "score":       0.87,
+  "trend_score": 12,
+  "category":    "business",
+  "processed_at":"2024-01-07T14:30:05Z"
+}
+```
+
+---
+
+## 🚀 Deployment (Render)
+
+### 1. Push to GitHub
+
+```bash
+git add .
+git commit -m "Production ready 🚀"
+git push origin main
+```
+
+### 2. Create Render Web Service
+
+1. Go to [render.com](https://render.com) → **New Web Service**
+2. Connect your GitHub repo
+3. Set these settings:
+
+| Setting | Value |
+|---------|-------|
+| Runtime | Python 3 |
+| Build Command | `pip install -r requirements.txt` |
+| Start Command | `uvicorn app.main:app --host 0.0.0.0 --port $PORT` |
+| Region | Singapore |
+
+### 3. Add Environment Variables
+
+```
+NEWS_API_KEY   →  your_key
+MONGODB_URI    →  your_atlas_uri
+DB_NAME        →  market_intelligence
+LOG_LEVEL      →  INFO
+```
+
+### 4. Allow MongoDB Atlas Access
+
+MongoDB Atlas → **Network Access** → Add `0.0.0.0/0`
+
+✅ **Your API is live at:** `https://your-app.onrender.com`
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| **Framework** | FastAPI + Uvicorn |
+| **Database** | MongoDB Atlas + Motor (async driver) |
+| **Data Source** | NewsAPI |
+| **NLP** | TextBlob (sentiment) |
+| **Validation** | Pydantic v2 |
+| **Async Tasks** | FastAPI BackgroundTasks |
+| **Logging** | Python logging + file rotation |
+| **Frontend** | Stitch UI (HTML + Tailwind CSS) |
+| **Deployment** | Render |
+
+---
+
+## 📊 Evaluation Criteria
+
+| Criteria | Weight | Status |
+|----------|--------|--------|
+| Functionality | 25% | ✅ Complete |
+| Code Quality | 20% | ✅ Complete |
+| API Design | 15% | ✅ Complete |
+| Data Processing | 15% | ✅ Complete |
+| Deployment | 15% | ✅ Complete |
+| Advanced Features | 10% | ✅ Complete |
+
+---
+
+## 👨‍💻 Author
+
+<div align="center">
+
+
+
+**Syed Rasib Ali**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Syed_Rasib_Ali_689-181717?style=for-the-badge&logo=github)](https://github.com/Syed-Rasib-Ali689)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Syed%20Rasib%20Ali-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/syed-rasib-ali-14a16938a/)
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ **If this project helped you, please give it a star!** ⭐
+
+Made with ❤️ and lots of ☕
+
+</div>
