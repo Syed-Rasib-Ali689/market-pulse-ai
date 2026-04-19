@@ -1,0 +1,928 @@
+2026-04-18 15:19:48,985 - app.main - INFO - Application starting up...
+2026-04-18 15:19:49,217 - app.database - INFO - Connected to MongoDB
+2026-04-18 15:24:40,081 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:24:40,085 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category business: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:24:40,485 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:24:40,490 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category technology: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:24:40,843 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:24:40,846 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category science: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:24:40,851 - app.services.news_fetcher - INFO - Ingested 0 articles successfully.
+2026-04-18 15:24:40,852 - app.routers.ingest - INFO - Pipeline fetch phase complete. 0 fetched.
+2026-04-18 15:24:40,999 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-18 15:24:41,000 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-18 15:25:31,675 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:25:31,680 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category business: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:25:32,083 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:25:32,084 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category technology: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:25:32,495 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:25:32,500 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category science: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:25:32,506 - app.services.news_fetcher - INFO - Ingested 0 articles successfully.
+2026-04-18 15:25:32,507 - app.routers.ingest - INFO - Pipeline fetch phase complete. 0 fetched.
+2026-04-18 15:25:32,707 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-18 15:25:32,707 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-18 15:28:04,250 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:28:04,353 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category business: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:28:04,710 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:28:04,715 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category technology: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:28:05,080 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:28:05,084 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category science: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:28:05,087 - app.services.news_fetcher - INFO - Ingested 0 articles successfully.
+2026-04-18 15:28:05,088 - app.routers.ingest - INFO - Pipeline fetch phase complete. 0 fetched.
+2026-04-18 15:28:05,242 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-18 15:28:05,243 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-18 15:32:33,358 - app.main - INFO - Application starting up...
+2026-04-18 15:32:33,394 - app.database - INFO - Connected to MongoDB
+2026-04-18 15:33:11,251 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:33:11,252 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category business: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:33:11,607 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:33:11,611 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category technology: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:33:11,970 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:33:11,974 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category business: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:33:11,987 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:33:11,990 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category science: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:33:11,999 - app.services.news_fetcher - INFO - Ingested 0 articles successfully.
+2026-04-18 15:33:12,000 - app.routers.ingest - INFO - Pipeline fetch phase complete. 0 fetched.
+2026-04-18 15:33:12,888 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:33:12,890 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category technology: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:33:13,240 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:33:13,244 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category science: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:33:13,248 - app.services.news_fetcher - INFO - Ingested 0 articles successfully.
+2026-04-18 15:33:13,248 - app.routers.ingest - INFO - Pipeline fetch phase complete. 0 fetched.
+2026-04-18 15:33:14,521 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-18 15:33:14,522 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-18 15:33:14,523 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-18 15:33:14,524 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-18 15:38:13,428 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:38:13,431 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category business: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:38:13,781 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:38:13,784 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category technology: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:38:14,147 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 15:38:14,150 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category science: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 15:38:14,155 - app.services.news_fetcher - INFO - Ingested 0 articles successfully.
+2026-04-18 15:38:14,156 - app.routers.ingest - INFO - Pipeline fetch phase complete. 0 fetched.
+2026-04-18 15:38:14,314 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-18 15:38:14,315 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-18 20:35:41,026 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 20:35:41,036 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category business: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 20:35:42,040 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 20:35:42,041 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category technology: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 20:35:43,064 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e "HTTP/1.1 401 Unauthorized"
+2026-04-18 20:35:43,067 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category science: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 36, in fetch_news_and_store
+    response.raise_for_status()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\httpx\_models.py", line 758, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=ca8504254d6b5104972e1404042ab34e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-04-18 20:35:43,070 - app.services.news_fetcher - INFO - Ingested 0 articles successfully.
+2026-04-18 20:35:43,070 - app.routers.ingest - INFO - Pipeline fetch phase complete. 0 fetched.
+2026-04-18 20:36:13,550 - app.routers.ingest - ERROR - Error in background ingestion pipeline: SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e35dc1293638dae9379af4, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\routers\ingest.py", line 16, in run_pipeline
+    articles_processed = await process_raw_data()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\processor.py", line 70, in process_raw_data
+    docs = await cursor.to_list(length=100)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\motor\core.py", line 1696, in _to_list
+    result = get_more_result.result()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\cursor.py", line 1213, in _refresh
+    self._send_message(q)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\cursor.py", line 1108, in _send_message
+    response = client._run_operation(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1938, in _run_operation
+    return self._retryable_read(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2048, in _retryable_read
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2014, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2763, in run
+    return self._read() if self._is_read else self._write()
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2908, in _read
+    self._server = self._get_server()
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2856, in _get_server
+    return self._client._select_server(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1833, in _select_server
+    server = topology.select_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 428, in select_server
+    server = self._select_server(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 402, in _select_server
+    servers = self.select_servers(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 298, in select_servers
+    server_descriptions = self._select_servers_loop(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 359, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e35dc1293638dae9379af4, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-04-19 01:10:45,414 - app.main - INFO - Application starting up...
+2026-04-19 01:10:45,480 - app.database - INFO - Connected to MongoDB
+2026-04-19 01:11:56,833 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:12:29,063 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category business: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 73, in fetch_news_and_store
+    await raw_collection.insert_one(raw_doc)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 891, in insert_one
+    self._insert_one(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 831, in _insert_one
+    self._database.client._retryable_write(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2083, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1968, in _retry_with_session
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2014, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2763, in run
+    return self._read() if self._is_read else self._write()
+                                              ^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2873, in _write
+    self._server = self._get_server()
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2856, in _get_server
+    return self._client._select_server(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1833, in _select_server
+    server = topology.select_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 428, in select_server
+    server = self._select_server(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 402, in _select_server
+    servers = self.select_servers(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 298, in select_servers
+    server_descriptions = self._select_servers_loop(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 359, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-04-19 01:12:29,644 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:12:37,141 - app.routers.trends - ERROR - Error retrieving trends: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\routers\trends.py", line 18, in get_trends
+    trends = await get_trending_keywords(days=days, limit=limit)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\analyzer.py", line 26, in get_trending_keywords
+    results = await cursor.to_list(length=limit)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\motor\core.py", line 1696, in _to_list
+    result = get_more_result.result()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\motor\core.py", line 1917, in _on_started
+    pymongo_cursor = future.result()
+                     ^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 3010, in aggregate
+    return self._aggregate(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 2908, in _aggregate
+    return self._database.client._retryable_read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2048, in _retryable_read
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2014, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2763, in run
+    return self._read() if self._is_read else self._write()
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2908, in _read
+    self._server = self._get_server()
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2856, in _get_server
+    return self._client._select_server(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1833, in _select_server
+    server = topology.select_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 428, in select_server
+    server = self._select_server(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 402, in _select_server
+    servers = self.select_servers(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 298, in select_servers
+    server_descriptions = self._select_servers_loop(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 359, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-04-19 01:12:59,953 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category technology: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 73, in fetch_news_and_store
+    await raw_collection.insert_one(raw_doc)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 891, in insert_one
+    self._insert_one(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 831, in _insert_one
+    self._database.client._retryable_write(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2083, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1968, in _retry_with_session
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2014, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2763, in run
+    return self._read() if self._is_read else self._write()
+                                              ^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2873, in _write
+    self._server = self._get_server()
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2856, in _get_server
+    return self._client._select_server(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1833, in _select_server
+    server = topology.select_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 428, in select_server
+    server = self._select_server(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 402, in _select_server
+    servers = self.select_servers(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 298, in select_servers
+    server_descriptions = self._select_servers_loop(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 359, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-04-19 01:13:00,744 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:13:30,905 - app.services.news_fetcher - ERROR - Failed to fetch or store news for category science: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\news_fetcher.py", line 73, in fetch_news_and_store
+    await raw_collection.insert_one(raw_doc)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 891, in insert_one
+    self._insert_one(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 831, in _insert_one
+    self._database.client._retryable_write(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2083, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1968, in _retry_with_session
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2014, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2763, in run
+    return self._read() if self._is_read else self._write()
+                                              ^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2873, in _write
+    self._server = self._get_server()
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2856, in _get_server
+    return self._client._select_server(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1833, in _select_server
+    server = topology.select_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 428, in select_server
+    server = self._select_server(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 402, in _select_server
+    servers = self.select_servers(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 298, in select_servers
+    server_descriptions = self._select_servers_loop(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 359, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-04-19 01:13:30,912 - app.services.news_fetcher - INFO - Ingested 0 articles successfully.
+2026-04-19 01:13:30,913 - app.routers.ingest - INFO - Pipeline fetch phase complete. 0 fetched.
+2026-04-19 01:13:53,354 - app.routers.insights - ERROR - Error retrieving insights: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\routers\insights.py", line 15, in get_insights
+    insights = await get_sentiment_insights()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\analyzer.py", line 37, in get_sentiment_insights
+    total_docs = await col.count_documents({})
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 2163, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session, _Op.COUNT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 2177, in _retryable_non_cursor_read
+    return client._retryable_read(func, self._read_preference_for(s), s, operation)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2048, in _retryable_read
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2014, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2763, in run
+    return self._read() if self._is_read else self._write()
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2908, in _read
+    self._server = self._get_server()
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2856, in _get_server
+    return self._client._select_server(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1833, in _select_server
+    server = topology.select_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 428, in select_server
+    server = self._select_server(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 402, in _select_server
+    servers = self.select_servers(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 298, in select_servers
+    server_descriptions = self._select_servers_loop(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 359, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-04-19 01:14:01,067 - app.routers.ingest - ERROR - Error in background ingestion pipeline: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\routers\ingest.py", line 16, in run_pipeline
+    articles_processed = await process_raw_data()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\processor.py", line 70, in process_raw_data
+    docs = await cursor.to_list(length=100)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\motor\core.py", line 1696, in _to_list
+    result = get_more_result.result()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\cursor.py", line 1213, in _refresh
+    self._send_message(q)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\cursor.py", line 1108, in _send_message
+    response = client._run_operation(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1938, in _run_operation
+    return self._retryable_read(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2048, in _retryable_read
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2014, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2763, in run
+    return self._read() if self._is_read else self._write()
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2908, in _read
+    self._server = self._get_server()
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2856, in _get_server
+    return self._client._select_server(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1833, in _select_server
+    server = topology.select_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 428, in select_server
+    server = self._select_server(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 402, in _select_server
+    servers = self.select_servers(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 298, in select_servers
+    server_descriptions = self._select_servers_loop(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 359, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-04-19 01:16:24,707 - app.routers.search - ERROR - Error in search: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\routers\search.py", line 19, in search
+    results, total_pages = await search_articles(query=q, page=page, limit=limit)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\services\analyzer.py", line 75, in search_articles
+    total_count = await col.count_documents(search_filter)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 2163, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session, _Op.COUNT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\collection.py", line 2177, in _retryable_non_cursor_read
+    return client._retryable_read(func, self._read_preference_for(s), s, operation)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2048, in _retryable_read
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2014, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2763, in run
+    return self._read() if self._is_read else self._write()
+           ^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2908, in _read
+    self._server = self._get_server()
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2856, in _get_server
+    return self._client._select_server(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1833, in _select_server
+    server = topology.select_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 428, in select_server
+    server = self._select_server(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 402, in _select_server
+    servers = self.select_servers(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 298, in select_servers
+    server_descriptions = self._select_servers_loop(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymongo\synchronous\topology.py", line 359, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 69e3e54500120cc51ac4b493, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-00.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-01.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-nwmxwz5-shard-00-02.2l8hqwl.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-04-19 01:28:03,858 - app.main - INFO - Application starting up...
+2026-04-19 01:28:03,911 - app.database - INFO - Connected to MongoDB
+2026-04-19 01:28:19,566 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:28:25,019 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:28:30,540 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:28:35,743 - app.services.news_fetcher - INFO - Ingested 54 articles successfully.
+2026-04-19 01:28:35,744 - app.routers.ingest - INFO - Pipeline fetch phase complete. 54 fetched.
+2026-04-19 01:29:07,360 - app.services.processor - INFO - Processed 54 articles successfully.
+2026-04-19 01:29:07,361 - app.routers.ingest - INFO - Pipeline process phase complete. 54 processed.
+2026-04-19 01:49:42,135 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:49:46,706 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:49:52,153 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:49:57,397 - app.services.news_fetcher - INFO - Ingested 54 articles successfully.
+2026-04-19 01:49:57,397 - app.routers.ingest - INFO - Pipeline fetch phase complete. 54 fetched.
+2026-04-19 01:50:32,802 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:50:34,814 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-19 01:50:34,816 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-19 01:50:38,970 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:50:45,888 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:50:50,277 - app.services.news_fetcher - INFO - Ingested 54 articles successfully.
+2026-04-19 01:50:50,277 - app.routers.ingest - INFO - Pipeline fetch phase complete. 54 fetched.
+2026-04-19 01:51:12,570 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:51:16,034 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:51:20,709 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-19 01:51:20,709 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-19 01:51:22,998 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=d827cc76eeb1474491991394db058490 "HTTP/1.1 200 OK"
+2026-04-19 01:51:28,574 - app.services.news_fetcher - INFO - Ingested 54 articles successfully.
+2026-04-19 01:51:28,574 - app.routers.ingest - INFO - Pipeline fetch phase complete. 54 fetched.
+2026-04-19 01:51:48,211 - app.main - INFO - Application starting up...
+2026-04-19 01:51:48,462 - app.database - INFO - Connected to MongoDB
+2026-04-19 01:52:01,461 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: openai
+2026-04-19 01:52:03,196 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=openai&language=en&apiKey=d827cc76eeb1474491991394db058490&sortBy=publishedAt&pageSize=50 "HTTP/1.1 200 OK"
+2026-04-19 01:52:17,149 - app.services.news_fetcher - INFO - Ingested 50 articles successfully.
+2026-04-19 01:52:17,150 - app.routers.ingest - INFO - Pipeline fetch phase complete. 50 fetched.
+2026-04-19 01:53:00,426 - app.services.processor - INFO - Processed 49 articles successfully.
+2026-04-19 01:53:00,426 - app.routers.ingest - INFO - Pipeline process phase complete. 49 processed.
+2026-04-19 02:01:13,475 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: Iran VS USA
+2026-04-19 02:01:16,252 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=Iran%20VS%20USA&language=en&apiKey=d827cc76eeb1474491991394db058490&sortBy=publishedAt&pageSize=50 "HTTP/1.1 200 OK"
+2026-04-19 02:01:29,048 - app.services.news_fetcher - INFO - Ingested 50 articles successfully.
+2026-04-19 02:01:29,048 - app.routers.ingest - INFO - Pipeline fetch phase complete. 50 fetched.
+2026-04-19 02:02:05,620 - app.services.processor - INFO - Processed 49 articles successfully.
+2026-04-19 02:02:05,621 - app.routers.ingest - INFO - Pipeline process phase complete. 49 processed.
+2026-04-19 02:12:39,317 - app.main - INFO - Application starting up...
+2026-04-19 02:12:39,587 - app.database - INFO - Connected to MongoDB
+2026-04-19 02:20:46,188 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: RTX 5090
+2026-04-19 02:20:49,088 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=RTX%205090&language=en&apiKey=d827cc76eeb1474491991394db058490&sortBy=publishedAt&pageSize=50 "HTTP/1.1 200 OK"
+2026-04-19 02:21:01,566 - app.services.news_fetcher - INFO - Ingested 50 articles successfully.
+2026-04-19 02:21:01,567 - app.routers.ingest - INFO - Pipeline fetch phase complete. 50 fetched.
+2026-04-19 02:21:01,575 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: RTX 5090
+2026-04-19 02:21:03,567 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=RTX%205090&language=en&apiKey=d827cc76eeb1474491991394db058490&sortBy=publishedAt&pageSize=50 "HTTP/1.1 200 OK"
+2026-04-19 02:21:14,842 - app.services.news_fetcher - INFO - Ingested 50 articles successfully.
+2026-04-19 02:21:14,843 - app.routers.ingest - INFO - Pipeline fetch phase complete. 50 fetched.
+2026-04-19 02:21:36,602 - app.services.processor - INFO - Processed 46 articles successfully.
+2026-04-19 02:21:36,602 - app.routers.ingest - INFO - Pipeline process phase complete. 46 processed.
+2026-04-19 02:21:38,044 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-19 02:21:38,045 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-19 02:30:04,868 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: finance
+2026-04-19 02:30:08,488 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=finance&language=en&apiKey=d827cc76eeb1474491991394db058490&sortBy=publishedAt&pageSize=50 "HTTP/1.1 200 OK"
+2026-04-19 02:30:19,881 - app.services.news_fetcher - INFO - Ingested 48 articles successfully.
+2026-04-19 02:30:19,883 - app.routers.ingest - INFO - Pipeline fetch phase complete. 48 fetched.
+2026-04-19 02:30:49,673 - app.services.processor - INFO - Processed 46 articles successfully.
+2026-04-19 02:30:49,673 - app.routers.ingest - INFO - Pipeline process phase complete. 46 processed.
+2026-04-19 02:38:58,716 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: Antrophic
+2026-04-19 02:39:00,932 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: Antrophic
+2026-04-19 02:39:02,401 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=Antrophic&language=en&apiKey=d827cc76eeb1474491991394db058490&sortBy=publishedAt&pageSize=50 "HTTP/1.1 200 OK"
+2026-04-19 02:39:02,564 - app.services.news_fetcher - INFO - Ingested 1 articles successfully.
+2026-04-19 02:39:02,565 - app.routers.ingest - INFO - Pipeline fetch phase complete. 1 fetched.
+2026-04-19 02:39:02,754 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=Antrophic&language=en&apiKey=d827cc76eeb1474491991394db058490&sortBy=publishedAt&pageSize=50 "HTTP/1.1 200 OK"
+2026-04-19 02:39:02,912 - app.services.news_fetcher - INFO - Ingested 1 articles successfully.
+2026-04-19 02:39:02,913 - app.routers.ingest - INFO - Pipeline fetch phase complete. 1 fetched.
+2026-04-19 02:39:23,043 - app.services.processor - INFO - Processed 1 articles successfully.
+2026-04-19 02:39:23,044 - app.routers.ingest - INFO - Pipeline process phase complete. 1 processed.
+2026-04-19 02:39:23,186 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-19 02:39:23,193 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-19 02:39:38,495 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: Antrophic
+2026-04-19 02:39:40,715 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=Antrophic&language=en&apiKey=d827cc76eeb1474491991394db058490&sortBy=publishedAt&pageSize=50 "HTTP/1.1 200 OK"
+2026-04-19 02:39:40,876 - app.services.news_fetcher - INFO - Ingested 1 articles successfully.
+2026-04-19 02:39:40,876 - app.routers.ingest - INFO - Pipeline fetch phase complete. 1 fetched.
+2026-04-19 02:40:04,014 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-19 02:40:04,014 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-19 14:41:11,964 - app.main - INFO - Application starting up...
+2026-04-19 14:41:12,027 - app.database - INFO - Connected to MongoDB
+2026-04-19 14:41:30,491 - app.routers.research - INFO - Research chat request received: 'Tell me about Pakistan economy'
+2026-04-19 14:41:30,491 - app.services.nlp_extractor - INFO - Extracted topic 'pakistan economy' from query 'Tell me about Pakistan economy'
+2026-04-19 14:41:30,492 - app.routers.research - INFO - Extracted topic: 'pakistan economy'
+2026-04-19 14:41:33,209 - app.routers.research - INFO - Found 0 articles in DB for topic 'pakistan economy'
+2026-04-19 14:41:33,210 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-19 14:41:35,454 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=pakistan%20economy&from=2026-04-12&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-19 14:41:35,925 - app.routers.research - INFO - Fetched 85 fresh articles from News API
+2026-04-19 14:41:35,953 - app.routers.research - INFO - Report generated in 5461ms
+2026-04-19 14:41:59,812 - app.routers.research - INFO - Direct research request: topic='artificial intelligence', days=7
+2026-04-19 14:42:00,033 - app.routers.research - INFO - Found 0 articles in DB for topic 'artificial intelligence'
+2026-04-19 14:42:00,034 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-19 14:42:01,874 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=artificial%20intelligence&from=2026-04-12&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-19 14:42:02,056 - app.routers.research - INFO - Fetched 96 fresh articles from News API
+2026-04-19 14:42:02,058 - app.routers.research - INFO - Report generated in 2246ms
+2026-04-19 14:43:30,680 - app.main - INFO - Application starting up...
+2026-04-19 14:43:30,709 - app.database - INFO - Connected to MongoDB
+2026-04-19 14:44:59,604 - app.routers.research - INFO - Research chat request received: 'Allama Iqbal'
+2026-04-19 14:44:59,605 - app.services.nlp_extractor - INFO - Extracted topic 'allama iqbal' from query 'Allama Iqbal'
+2026-04-19 14:44:59,605 - app.routers.research - INFO - Extracted topic: 'allama iqbal'
+2026-04-19 14:45:02,033 - app.routers.research - INFO - Found 0 articles in DB for topic 'allama iqbal'
+2026-04-19 14:45:02,035 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-19 14:45:04,189 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=allama%20iqbal&from=2026-04-12&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-19 14:45:04,197 - app.routers.research - INFO - Fetched 0 fresh articles from News API
+2026-04-19 14:45:04,201 - app.routers.research - INFO - Report generated in 4597ms
+2026-04-19 14:45:55,316 - app.routers.research - INFO - Research chat request received: 'what is crypto'
+2026-04-19 14:45:55,317 - app.services.nlp_extractor - INFO - Extracted topic 'crypto' from query 'what is crypto'
+2026-04-19 14:45:55,317 - app.routers.research - INFO - Extracted topic: 'crypto'
+2026-04-19 14:45:55,540 - app.routers.research - INFO - Found 1 articles in DB for topic 'crypto'
+2026-04-19 14:45:55,540 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-19 14:45:57,689 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=crypto&from=2026-04-12&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-19 14:45:58,212 - app.routers.research - INFO - Fetched 99 fresh articles from News API
+2026-04-19 14:45:58,272 - app.routers.research - INFO - Report generated in 2956ms
+2026-04-19 14:46:59,302 - app.routers.research - INFO - Direct research request: topic='allama iqbal', days=7
+2026-04-19 14:46:59,451 - app.routers.research - INFO - Found 0 articles in DB for topic 'allama iqbal'
+2026-04-19 14:46:59,452 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-19 14:47:01,400 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=allama%20iqbal&from=2026-04-12&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-19 14:47:01,404 - app.routers.research - INFO - Fetched 0 fresh articles from News API
+2026-04-19 14:47:01,406 - app.routers.research - INFO - Report generated in 2104ms
+2026-04-19 14:48:33,929 - app.routers.research - INFO - Direct research request: topic='pakistan economy', days=10
+2026-04-19 14:48:34,227 - app.routers.research - INFO - Found 85 articles in DB for topic 'pakistan economy'
+2026-04-19 14:48:34,255 - app.routers.research - INFO - Report generated in 325ms
+2026-04-19 15:22:42,725 - app.routers.research - INFO - Research chat request received: 'Pakistan economy'
+2026-04-19 15:22:42,728 - app.services.nlp_extractor - INFO - Extracted topic 'pakistan economy' from query 'Pakistan economy'
+2026-04-19 15:22:42,728 - app.routers.research - INFO - Extracted topic: 'pakistan economy'
+2026-04-19 15:22:43,809 - app.routers.research - INFO - Found 85 articles in DB for topic 'pakistan economy'
+2026-04-19 15:22:43,816 - app.routers.research - INFO - Report generated in 1091ms
+2026-04-19 15:22:59,696 - app.routers.research - INFO - Direct research request: topic='pakistan economy', days=7
+2026-04-19 15:23:00,387 - app.routers.research - INFO - Found 85 articles in DB for topic 'pakistan economy'
+2026-04-19 15:23:00,400 - app.routers.research - INFO - Report generated in 704ms
+2026-04-19 15:23:33,263 - app.routers.search - ERROR - Error in search: 1 validation error for ProcessedArticle
+trend_score
+  Field required [type=missing, input_value={'_id': ObjectId('69e4a36...': 'news', 'score': 0.5}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.5/v/missing
+Traceback (most recent call last):
+  File "E:\python_projects\Market_Intellgence\market-intelligence\app\routers\search.py", line 20, in search
+    articles = [ProcessedArticle(**item) for item in results]
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydantic\main.py", line 164, in __init__
+    __pydantic_self__.__pydantic_validator__.validate_python(data, self_instance=__pydantic_self__)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for ProcessedArticle
+trend_score
+  Field required [type=missing, input_value={'_id': ObjectId('69e4a36...': 'news', 'score': 0.5}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.5/v/missing
+2026-04-19 15:28:48,687 - app.routers.research - INFO - Research chat request received: 'Crypto'
+2026-04-19 15:28:48,687 - app.services.nlp_extractor - INFO - Extracted topic 'crypto' from query 'Crypto'
+2026-04-19 15:28:48,688 - app.routers.research - INFO - Extracted topic: 'crypto'
+2026-04-19 15:28:49,557 - app.routers.research - INFO - Found 100 articles in DB for topic 'crypto'
+2026-04-19 15:28:49,565 - app.routers.research - INFO - Report generated in 878ms
+2026-04-19 15:28:55,128 - app.routers.research - INFO - Direct research request: topic='crypto', days=7
+2026-04-19 15:28:57,645 - app.routers.research - INFO - Found 100 articles in DB for topic 'crypto'
+2026-04-19 15:28:57,657 - app.routers.research - INFO - Report generated in 2528ms
+2026-04-19 15:31:57,609 - app.routers.research - INFO - Research chat request received: 'Tesla Stocks'
+2026-04-19 15:31:57,612 - app.services.nlp_extractor - INFO - Extracted topic 'tesla stocks' from query 'Tesla Stocks'
+2026-04-19 15:31:57,613 - app.routers.research - INFO - Extracted topic: 'tesla stocks'
+2026-04-19 15:31:57,819 - app.routers.research - INFO - Found 0 articles in DB for topic 'tesla stocks'
+2026-04-19 15:31:57,820 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-19 15:32:01,026 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=tesla%20stocks&from=2026-04-12&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-19 15:32:01,252 - app.routers.research - INFO - Fetched 45 fresh articles from News API
+2026-04-19 15:32:01,260 - app.routers.research - INFO - Report generated in 3650ms
+2026-04-19 16:43:37,016 - app.main - INFO - Application starting up...
+2026-04-19 16:43:37,074 - app.database - INFO - Connected to MongoDB
+2026-04-20 01:37:47,528 - app.main - INFO - Application starting up...
+2026-04-20 01:37:48,807 - app.database - INFO - Connected to MongoDB
+2026-04-20 01:58:19,002 - app.routers.research - INFO - Research chat request received: 'hi'
+2026-04-20 01:58:19,013 - app.services.nlp_extractor - INFO - Extracted topic 'hi' from query 'hi'
+2026-04-20 01:58:19,013 - app.routers.research - INFO - Extracted topic: 'hi'
+2026-04-20 01:58:19,899 - app.routers.research - INFO - Found 119 articles in DB for topic 'hi'
+2026-04-20 01:58:20,337 - app.routers.research - INFO - Report generated in 1335ms
+2026-04-20 02:15:58,912 - app.main - INFO - Application starting up...
+2026-04-20 02:15:58,991 - app.database - INFO - Connected to MongoDB
+2026-04-20 02:18:22,556 - app.routers.research - INFO - Research chat request received: 'Tell me about Pakistan economy'
+2026-04-20 02:18:22,566 - app.services.nlp_extractor - INFO - Extracted topic 'pakistan economy' from query 'Tell me about Pakistan economy'
+2026-04-20 02:18:22,566 - app.routers.research - INFO - Extracted topic: 'pakistan economy'
+2026-04-20 02:18:23,170 - app.routers.research - INFO - Found 85 articles in DB for topic 'pakistan economy'
+2026-04-20 02:18:23,252 - app.routers.research - INFO - Report generated in 695ms
+2026-04-20 02:18:36,891 - app.routers.research - INFO - Research chat request received: 'tesla stock'
+2026-04-20 02:18:36,891 - app.services.nlp_extractor - INFO - Extracted topic 'tesla stock' from query 'tesla stock'
+2026-04-20 02:18:36,891 - app.routers.research - INFO - Extracted topic: 'tesla stock'
+2026-04-20 02:18:37,038 - app.routers.research - INFO - Found 0 articles in DB for topic 'tesla stock'
+2026-04-20 02:18:37,039 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-20 02:18:41,042 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=tesla%20stock&from=2026-04-13&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-20 02:18:42,480 - app.routers.research - INFO - Fetched 100 fresh articles from News API
+2026-04-20 02:18:42,485 - app.routers.research - INFO - Report generated in 5594ms
+2026-04-20 02:19:10,826 - app.routers.research - INFO - Research chat request received: 'tell me about Quantum AI'
+2026-04-20 02:19:10,826 - app.services.nlp_extractor - INFO - Extracted topic 'quantum ai' from query 'tell me about Quantum AI'
+2026-04-20 02:19:10,826 - app.routers.research - INFO - Extracted topic: 'quantum ai'
+2026-04-20 02:19:11,001 - app.routers.research - INFO - Found 0 articles in DB for topic 'quantum ai'
+2026-04-20 02:19:11,001 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-20 02:19:13,492 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=quantum%20ai&from=2026-04-13&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-20 02:19:14,756 - app.routers.research - INFO - Fetched 100 fresh articles from News API
+2026-04-20 02:19:14,763 - app.routers.research - INFO - Report generated in 3937ms
+2026-04-20 02:19:47,062 - app.routers.research - INFO - Research chat request received: 'Open AI'
+2026-04-20 02:19:47,062 - app.services.nlp_extractor - INFO - Extracted topic 'open ai' from query 'Open AI'
+2026-04-20 02:19:47,063 - app.routers.research - INFO - Extracted topic: 'open ai'
+2026-04-20 02:19:47,211 - app.routers.research - INFO - Found 2 articles in DB for topic 'open ai'
+2026-04-20 02:19:47,212 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-20 02:19:48,203 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=open%20ai&from=2026-04-13&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-20 02:19:48,483 - app.routers.research - INFO - Fetched 94 fresh articles from News API
+2026-04-20 02:19:48,487 - app.routers.research - INFO - Report generated in 1425ms
+2026-04-20 02:20:03,110 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: None
+2026-04-20 02:20:04,067 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:20:06,995 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:20:10,294 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:20:13,201 - app.services.news_fetcher - INFO - Ingested 57 articles successfully.
+2026-04-20 02:20:13,203 - app.routers.ingest - INFO - Pipeline fetch phase complete. 57 fetched.
+2026-04-20 02:20:37,514 - app.services.processor - INFO - Processed 57 articles successfully.
+2026-04-20 02:20:37,514 - app.routers.ingest - INFO - Pipeline process phase complete. 57 processed.
+2026-04-20 02:24:40,136 - app.routers.research - INFO - Research chat request received: 'Crptyo market'
+2026-04-20 02:24:40,136 - app.services.nlp_extractor - INFO - Extracted topic 'crptyo market' from query 'Crptyo market'
+2026-04-20 02:24:40,136 - app.routers.research - INFO - Extracted topic: 'crptyo market'
+2026-04-20 02:24:40,324 - app.routers.research - INFO - Found 0 articles in DB for topic 'crptyo market'
+2026-04-20 02:24:40,325 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-20 02:24:41,973 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=crptyo%20market&from=2026-04-13&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-20 02:24:41,977 - app.routers.research - INFO - Fetched 0 fresh articles from News API
+2026-04-20 02:24:41,977 - app.routers.research - INFO - Report generated in 1840ms
+2026-04-20 02:25:02,081 - app.routers.research - INFO - Research chat request received: 'Tell me about Pakistan economy'
+2026-04-20 02:25:02,081 - app.services.nlp_extractor - INFO - Extracted topic 'pakistan economy' from query 'Tell me about Pakistan economy'
+2026-04-20 02:25:02,081 - app.routers.research - INFO - Extracted topic: 'pakistan economy'
+2026-04-20 02:25:02,522 - app.routers.research - INFO - Found 85 articles in DB for topic 'pakistan economy'
+2026-04-20 02:25:02,526 - app.routers.research - INFO - Report generated in 444ms
+2026-04-20 02:33:55,854 - app.routers.research - INFO - Direct research request: topic='iran stocks', days=7
+2026-04-20 02:33:56,002 - app.routers.research - INFO - Found 0 articles in DB for topic 'iran stocks'
+2026-04-20 02:33:56,002 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-20 02:33:57,821 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=iran%20stocks&from=2026-04-13&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-20 02:33:58,569 - app.routers.research - INFO - Fetched 91 fresh articles from News API
+2026-04-20 02:33:58,572 - app.routers.research - INFO - Report generated in 2718ms
+2026-04-20 02:36:26,419 - app.routers.research - INFO - Research chat request received: 'Renewable energy investments'
+2026-04-20 02:36:26,419 - app.services.nlp_extractor - INFO - Extracted topic 'renewable energy investments' from query 'Renewable energy investments'
+2026-04-20 02:36:26,419 - app.routers.research - INFO - Extracted topic: 'renewable energy investments'
+2026-04-20 02:36:26,566 - app.routers.research - INFO - Found 0 articles in DB for topic 'renewable energy investments'
+2026-04-20 02:36:26,566 - app.routers.research - INFO - Insufficient DB results — fetching from News API
+2026-04-20 02:36:28,635 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/everything?q=renewable%20energy%20investments&from=2026-04-13&sortBy=relevancy&apiKey=d827cc76eeb1474491991394db058490&language=en "HTTP/1.1 200 OK"
+2026-04-20 02:36:29,270 - app.routers.research - INFO - Fetched 96 fresh articles from News API
+2026-04-20 02:36:29,271 - app.routers.research - INFO - Report generated in 2852ms
+2026-04-20 02:40:20,550 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: None
+2026-04-20 02:40:22,475 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:40:25,526 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:40:28,902 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:40:31,925 - app.services.news_fetcher - INFO - Ingested 57 articles successfully.
+2026-04-20 02:40:31,925 - app.routers.ingest - INFO - Pipeline fetch phase complete. 57 fetched.
+2026-04-20 02:40:48,835 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-20 02:40:48,835 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-20 02:43:35,980 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: None
+2026-04-20 02:43:37,806 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:43:40,817 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:43:44,430 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:43:47,338 - app.services.news_fetcher - INFO - Ingested 57 articles successfully.
+2026-04-20 02:43:47,338 - app.routers.ingest - INFO - Pipeline fetch phase complete. 57 fetched.
+2026-04-20 02:44:04,133 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-20 02:44:04,133 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-20 02:47:36,126 - app.services.news_fetcher - INFO - fetch_news_and_store called with topic: None
+2026-04-20 02:47:37,980 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=business&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:47:40,978 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=technology&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:47:44,282 - httpx - INFO - HTTP Request: GET https://newsapi.org/v2/top-headlines?category=science&language=en&apiKey=d827cc76eeb1474491991394db058490&pageSize=20 "HTTP/1.1 200 OK"
+2026-04-20 02:47:47,183 - app.services.news_fetcher - INFO - Ingested 57 articles successfully.
+2026-04-20 02:47:47,183 - app.routers.ingest - INFO - Pipeline fetch phase complete. 57 fetched.
+2026-04-20 02:48:02,625 - app.services.processor - INFO - Processed 0 articles successfully.
+2026-04-20 02:48:02,626 - app.routers.ingest - INFO - Pipeline process phase complete. 0 processed.
+2026-04-20 03:06:01,924 - app.routers.research - INFO - Research chat request received: 'Google'
+2026-04-20 03:06:01,925 - app.services.nlp_extractor - INFO - Extracted topic 'google' from query 'Google'
+2026-04-20 03:06:01,925 - app.routers.research - INFO - Extracted topic: 'google'
+2026-04-20 03:06:02,222 - app.routers.research - INFO - Found 18 articles in DB for topic 'google'
+2026-04-20 03:06:02,225 - app.routers.research - INFO - Report generated in 301ms

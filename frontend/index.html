@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>MarketPulse AI - Intelligence Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL@20..48,100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        background: "#131318",
+                        surface: "#131318",
+                        "surface-container-lowest": "#0E0E13",
+                        "surface-container-low": "#1B1B20",
+                        "surface-container": "#1F1F25",
+                        "surface-container-high": "#2A2A2F",
+                        "surface-container-highest": "#35343A",
+                        "surface-dim": "#131318",
+                        "surface-bright": "#39383E",
+                        "on-background": "#E4E1E9",
+                        "on-surface": "#E4E1E9",
+                        "on-surface-variant": "#C7C4D7",
+                        "outline": "#908FA0",
+                        "outline-variant": "#464554",
+                        "primary": "#C0C1FF",
+                        "on-primary": "#1000A9",
+                        "primary-container": "#8083FF",
+                        "on-primary-container": "#0D0096",
+                        "secondary": "#D0BCFF",
+                        "on-secondary": "#3C0091",
+                        "secondary-container": "#571BC1",
+                        "on-secondary-container": "#C4ABFF",
+                        "tertiary": "#FFB783",
+                        "on-tertiary": "#4F2500",
+                        "tertiary-container": "#D97721",
+                        "on-tertiary-container": "#452000",
+                        error: "#FFB4AB",
+                        "on-error": "#690005",
+                        "error-container": "#93000A",
+                        "on-error-container": "#FFDAD6",
+                        success: "#10B981",
+                        warning: "#F59E0B"
+                    },
+                    fontFamily: {
+                        sans: ["Inter"],
+                        mono: ["JetBrains Mono"]
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        glow: {
+                            '0%': { boxShadow: '0 0 20px rgba(192, 193, 255, 0.3)' },
+                            '100%': { boxShadow: '0 0 30px rgba(192, 193, 255, 0.6)' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .glass-panel {
+            background: rgba(31, 31, 37, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(192, 193, 255, 0.1);
+        }
+        
+        .glass-panel-hover:hover {
+            background: rgba(31, 31, 37, 0.85);
+            border: 1px solid rgba(192, 193, 255, 0.2);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #C0C1FF, #FFB783);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .pulse-indicator {
+            width: 8px;
+            height: 8px;
+            background: #10B981;
+            border-radius: 50%;
+            position: relative;
+        }
+        
+        .pulse-indicator::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: inherit;
+            border-radius: 50%;
+            animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+        
+        @keyframes pulse-ring {
+            0% { transform: scale(0.33); opacity: 0.8; }
+            80%, 100% { transform: scale(3); opacity: 0; }
+        }
+        
+        .volumetric-card {
+            background: linear-gradient(135deg, rgba(26, 26, 32, 0.8), rgba(42, 42, 47, 0.6));
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(192, 193, 255, 0.1);
+            box-shadow: 
+                0 8px 32px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.05);
+        }
+        
+        .volumetric-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 
+                0 12px 40px rgba(0, 0, 0, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.08);
+        }
+        
+        .tonal-transition {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .data-grid {
+            display: grid;
+            gap: 1px;
+            background: rgba(70, 69, 84, 0.3);
+        }
+        
+        .data-grid > div {
+            background: rgba(26, 26, 32, 0.6);
+        }
+        
+        .chart-container {
+            position: relative;
+            height: 300px;
+        }
+        
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: rgba(26, 26, 32, 0.3);
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: rgba(192, 193, 255, 0.3);
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(192, 193, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-sans">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-panel">
+        <div class="flex items-center justify-between px-6 py-4">
+            <div class="flex items-center gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-primary-container/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-on-background">MarketPulse AI</h1>
+                        <p class="text-xs text-on-surface-variant font-mono">Intelligence Suite v2.0</p>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-6">
+                <a href="#dashboard" class="nav-item flex items-center gap-2 px-3 py-2 rounded-lg text-primary bg-primary/10 font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">dashboard</span>
+                    Dashboard
+                </a>
+                <a href="#research" class="nav-item flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">query_stats</span>
+                    Research
+                </a>
+                <a href="#analytics" class="nav-item flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">insights</span>
+                    Analytics
+                </a>
+                <a href="#search" class="nav-item flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">search</span>
+                    Search
+                </a>
+            </nav>
+            
+            <div class="flex items-center gap-4">
+                <button class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low tonal-transition">
+                    <span class="material-symbols-outlined">notifications</span>
+                </button>
+                <button class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low tonal-transition">
+                    <span class="material-symbols-outlined">settings</span>
+                </button>
+                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-sm text-on-primary">person</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-20 px-6 pb-12 min-h-screen">
+        <!-- Hero Section -->
+        <section class="mb-12 mt-8">
+            <div class="max-w-4xl">
+                <h1 class="text-5xl font-extrabold tracking-tight mb-4">
+                    AI-Powered <span class="gradient-text">Market Intelligence</span>
+                </h1>
+                <p class="text-lg text-on-surface-variant mb-8 max-w-2xl">
+                    Synthesize complex market data into actionable intelligence with precision. Real-time monitoring across millions of news sources.
+                </p>
+                
+                <!-- Search Bar -->
+                <div class="relative group max-w-2xl">
+                    <div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+                        <span class="material-symbols-outlined text-primary">search</span>
+                    </div>
+                    <input 
+                        type="text" 
+                        id="searchInput"
+                        placeholder="Research any topic..." 
+                        class="w-full bg-surface-container-low border border-outline-variant/20 rounded-2xl py-4 pl-14 pr-32 font-mono text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary tonal-transition text-on-surface placeholder:text-on-surface-variant/50"
+                    />
+                    <div class="absolute inset-y-2 right-2 flex items-center">
+                        <button onclick="performSearch()" class="bg-primary-container text-on-primary-container px-4 py-2 rounded-xl text-xs font-bold hover:bg-primary tonal-transition">
+                            Analyze
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KPI Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            <!-- Total Articles -->
+            <div class="volumetric-card p-6 rounded-2xl tonal-transition">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="w-10 h-10 rounded-xl bg-primary-container/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary">article</span>
+                    </div>
+                    <div class="flex items-center gap-1 text-success text-xs font-bold">
+                        <span class="material-symbols-outlined text-sm">trending_up</span>
+                        +12%
+                    </div>
+                </div>
+                <p class="text-xs text-on-surface-variant font-semibold uppercase tracking-wider mb-1">Total Articles</p>
+                <h3 class="text-2xl font-mono font-bold text-on-surface" id="totalArticles">1,247</h3>
+            </div>
+
+            <!-- Active Topics -->
+            <div class="volumetric-card p-6 rounded-2xl tonal-transition">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="w-10 h-10 rounded-xl bg-tertiary-container/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-tertiary">category</span>
+                    </div>
+                    <div class="pulse-indicator"></div>
+                </div>
+                <p class="text-xs text-on-surface-variant font-semibold uppercase tracking-wider mb-1">Active Topics</p>
+                <h3 class="text-2xl font-mono font-bold text-on-surface" id="activeTopics">89</h3>
+            </div>
+
+            <!-- Sentiment Score -->
+            <div class="volumetric-card p-6 rounded-2xl tonal-transition">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="w-10 h-10 rounded-xl bg-secondary-container/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-secondary">monitoring</span>
+                    </div>
+                    <span class="text-xs font-mono text-on-surface-variant">Stable</span>
+                </div>
+                <p class="text-xs text-on-surface-variant font-semibold uppercase tracking-wider mb-1">Avg Sentiment</p>
+                <h3 class="text-2xl font-mono font-bold text-on-surface" id="avgSentiment">62%</h3>
+            </div>
+
+            <!-- Trending Tags -->
+            <div class="volumetric-card p-6 rounded-2xl tonal-transition">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="w-10 h-10 rounded-xl bg-error-container/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-error">bolt</span>
+                    </div>
+                    <span class="text-xs font-bold text-error">HOT</span>
+                </div>
+                <p class="text-xs text-on-surface-variant font-semibold uppercase tracking-wider mb-1">Trending Tags</p>
+                <h3 class="text-2xl font-mono font-bold text-on-surface" id="trendingTags">12</h3>
+            </div>
+        </section>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Chart Section -->
+            <div class="lg:col-span-2 space-y-8">
+                <!-- Volume Chart -->
+                <div class="volumetric-card p-8 rounded-2xl">
+                    <div class="flex justify-between items-center mb-6">
+                        <div>
+                            <h2 class="text-xl font-bold text-on-surface mb-1">Articles Volume</h2>
+                            <p class="text-sm text-on-surface-variant">Last 14 days analysis</p>
+                        </div>
+                        <div class="flex bg-surface-container p-1 rounded-xl">
+                            <button class="px-3 py-1.5 text-xs font-bold rounded-lg bg-primary-container text-on-primary-container">14D</button>
+                            <button class="px-3 py-1.5 text-xs font-bold rounded-lg text-on-surface-variant hover:text-on-surface">30D</button>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="volumeChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="volumetric-card p-8 rounded-2xl">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-xl font-bold text-on-surface">Recent Activity</h2>
+                        <button class="text-primary text-xs font-bold hover:underline">View All</button>
+                    </div>
+                    <div class="space-y-4" id="activityFeed">
+                        <!-- Activity items will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="space-y-8">
+                <!-- Trending Keywords -->
+                <div class="volumetric-card p-8 rounded-2xl relative overflow-hidden">
+                    <div class="absolute -top-24 -right-24 w-48 h-48 bg-primary/10 blur-[100px]"></div>
+                    <h2 class="text-lg font-bold text-on-surface mb-6 flex items-center gap-2 relative z-10">
+                        <span class="material-symbols-outlined text-tertiary">local_fire_department</span>
+                        Trending Now
+                    </h2>
+                    <div class="space-y-4 relative z-10" id="trendingKeywords">
+                        <!-- Trending keywords will be populated by JavaScript -->
+                    </div>
+                    <button onclick="fullMarketScan()" class="w-full mt-6 py-3 rounded-xl border border-outline-variant/30 text-xs font-bold text-on-surface hover:bg-surface-container-low tonal-transition">
+                        Full Market Scan
+                    </button>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="volumetric-card p-6 rounded-2xl">
+                    <h3 class="text-lg font-bold text-on-surface mb-4">Quick Actions</h3>
+                    <div class="space-y-3">
+                        <button onclick="ingestNews()" class="w-full py-3 px-4 rounded-xl bg-primary-container text-on-primary-container font-bold text-sm tonal-transition hover:bg-primary">
+                            <span class="material-symbols-outlined text-sm mr-2">download</span>
+                            Ingest Latest News
+                        </button>
+                        <button onclick="generateReport()" class="w-full py-3 px-4 rounded-xl border border-outline-variant/30 text-on-surface font-bold text-sm tonal-transition hover:bg-surface-container-low">
+                            <span class="material-symbols-outlined text-sm mr-2">summarize</span>
+                            Generate Report
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="fixed top-24 right-6 z-50 space-y-2"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

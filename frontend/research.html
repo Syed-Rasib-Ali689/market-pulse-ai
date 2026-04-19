@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Research Lab - MarketPulse AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL@20..48,100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        background: "#131318",
+                        surface: "#131318",
+                        "surface-container-lowest": "#0E0E13",
+                        "surface-container-low": "#1B1B20",
+                        "surface-container": "#1F1F25",
+                        "surface-container-high": "#2A2A2F",
+                        "surface-container-highest": "#35343A",
+                        "surface-dim": "#131318",
+                        "surface-bright": "#39383E",
+                        "on-background": "#E4E1E9",
+                        "on-surface": "#E4E1E9",
+                        "on-surface-variant": "#C7C4D7",
+                        "outline": "#908FA0",
+                        "outline-variant": "#464554",
+                        "primary": "#C0C1FF",
+                        "on-primary": "#1000A9",
+                        "primary-container": "#8083FF",
+                        "on-primary-container": "#0D0096",
+                        "secondary": "#D0BCFF",
+                        "on-secondary": "#3C0091",
+                        "secondary-container": "#571BC1",
+                        "on-secondary-container": "#C4ABFF",
+                        "tertiary": "#FFB783",
+                        "on-tertiary": "#4F2500",
+                        "tertiary-container": "#D97721",
+                        "on-tertiary-container": "#452000",
+                        error: "#FFB4AB",
+                        "on-error": "#690005",
+                        "error-container": "#93000A",
+                        "on-error-container": "#FFDAD6",
+                        success: "#10B981",
+                        warning: "#F59E0B"
+                    },
+                    fontFamily: {
+                        sans: ["Inter"],
+                        mono: ["JetBrains Mono"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .glass-panel {
+            background: rgba(31, 31, 37, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(192, 193, 255, 0.1);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #C0C1FF, #FFB783);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .volumetric-card {
+            background: linear-gradient(135deg, rgba(26, 26, 32, 0.8), rgba(42, 42, 47, 0.6));
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(192, 193, 255, 0.1);
+            box-shadow: 
+                0 8px 32px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.05);
+        }
+        
+        .tonal-transition {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .typing-indicator {
+            display: inline-flex;
+            gap: 4px;
+        }
+        
+        .typing-indicator span {
+            width: 8px;
+            height: 8px;
+            background: #C0C1FF;
+            border-radius: 50%;
+            animation: typing 1.4s infinite;
+        }
+        
+        .typing-indicator span:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+        
+        .typing-indicator span:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+        
+        @keyframes typing {
+            0%, 60%, 100% {
+                transform: translateY(0);
+                opacity: 0.5;
+            }
+            30% {
+                transform: translateY(-10px);
+                opacity: 1;
+            }
+        }
+        
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: rgba(26, 26, 32, 0.3);
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: rgba(192, 193, 255, 0.3);
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(192, 193, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-sans">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-panel">
+        <div class="flex items-center justify-between px-6 py-4">
+            <div class="flex items-center gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-primary-container/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">query_stats</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-on-background">Research Lab</h1>
+                        <p class="text-xs text-on-surface-variant font-mono">AI-Powered Analysis</p>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-6">
+                <a href="index.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">dashboard</span>
+                    Dashboard
+                </a>
+                <a href="#" class="flex items-center gap-2 px-3 py-2 rounded-lg text-primary bg-primary/10 font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">query_stats</span>
+                    Research
+                </a>
+                <a href="analytics.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">insights</span>
+                    Analytics
+                </a>
+                <a href="search.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">search</span>
+                    Search
+                </a>
+            </nav>
+            
+            <div class="flex items-center gap-4">
+                <button class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low tonal-transition">
+                    <span class="material-symbols-outlined">settings</span>
+                </button>
+                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-sm text-on-primary">person</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-20 px-6 pb-12 min-h-screen">
+        <div class="max-w-6xl mx-auto">
+            <!-- Hero Section -->
+            <section class="mb-8 mt-8">
+                <h1 class="text-4xl font-bold mb-4">
+                    AI <span class="gradient-text">Research Assistant</span>
+                </h1>
+                <p class="text-lg text-on-surface-variant mb-8">
+                    Ask complex questions about market trends, companies, or industries. Get comprehensive insights powered by real-time data analysis.
+                </p>
+            </section>
+
+            <!-- Chat Interface -->
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+                <!-- Suggestions Panel -->
+                <div class="lg:col-span-1">
+                    <div class="volumetric-card p-6 rounded-2xl">
+                        <h3 class="text-lg font-bold text-on-surface mb-4 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-tertiary">lightbulb</span>
+                            Suggested Queries
+                        </h3>
+                        <div class="space-y-3">
+                            <button onclick="setQuery('Tell me about Pakistan economy')" class="w-full text-left p-3 rounded-xl bg-surface-container-low hover:bg-surface-container tonal-transition text-sm">
+                                <span class="text-primary font-medium">Pakistan Economy</span>
+                                <p class="text-xs text-on-surface-variant mt-1">Economic trends and forecasts</p>
+                            </button>
+                            <button onclick="setQuery('AI trends in semiconductor industry')" class="w-full text-left p-3 rounded-xl bg-surface-container-low hover:bg-surface-container tonal-transition text-sm">
+                                <span class="text-primary font-medium">AI & Semiconductors</span>
+                                <p class="text-xs text-on-surface-variant mt-1">Industry analysis and trends</p>
+                            </button>
+                            <button onclick="setQuery('Cryptocurrency market sentiment')" class="w-full text-left p-3 rounded-xl bg-surface-container-low hover:bg-surface-container tonal-transition text-sm">
+                                <span class="text-primary font-medium">Crypto Markets</span>
+                                <p class="text-xs text-on-surface-variant mt-1">Sentiment and price analysis</p>
+                            </button>
+                            <button onclick="setQuery('Renewable energy investments')" class="w-full text-left p-3 rounded-xl bg-surface-container-low hover:bg-surface-container tonal-transition text-sm">
+                                <span class="text-primary font-medium">Green Energy</span>
+                                <p class="text-xs text-on-surface-variant mt-1">Investment opportunities</p>
+                            </button>
+                        </div>
+                        
+                        <div class="mt-6 pt-6 border-t border-outline-variant/20">
+                            <h4 class="text-sm font-bold text-on-surface mb-3">Recent Research</h4>
+                            <div class="space-y-2" id="recentResearch">
+                                <!-- Recent research items will be populated here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chat Area -->
+                <div class="lg:col-span-3">
+                    <div class="volumetric-card rounded-2xl h-[600px] flex flex-col">
+                        <!-- Chat Header -->
+                        <div class="p-4 border-b border-outline-variant/20">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-sm text-on-primary" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-on-surface">MarketPulse AI</h3>
+                                    <p class="text-xs text-on-surface-variant">Advanced Research Assistant</p>
+                                </div>
+                                <div class="ml-auto">
+                                    <span class="flex items-center gap-1 text-xs text-success">
+                                        <span class="w-2 h-2 bg-success rounded-full"></span>
+                                        Online
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Messages Area -->
+                        <div id="chatMessages" class="flex-1 overflow-y-auto p-6 space-y-4">
+                            <!-- Welcome Message -->
+                            <div class="flex gap-4 max-w-[95%]">
+                                <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-primary to-secondary flex items-center justify-center shrink-0">
+                                    <span class="material-symbols-outlined text-sm text-on-primary" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+                                </div>
+                                <div class="space-y-4 w-full">
+                                    <div class="bg-surface-container-lowest p-6 rounded-xl rounded-tl-none">
+                                        <h3 class="text-lg font-bold text-primary mb-2">Welcome to Research Lab</h3>
+                                        <p class="text-on-surface leading-relaxed">
+                                            I'm your AI-powered research assistant. I can help you analyze market trends, 
+                                            research companies, investigate industries, and provide comprehensive insights 
+                                            based on real-time data analysis.
+                                        </p>
+                                        <div class="mt-4 grid grid-cols-2 gap-3">
+                                            <div class="bg-surface-container p-3 rounded-lg">
+                                                <p class="text-xs font-mono text-on-surface-variant mb-1">CAPABILITY</p>
+                                                <p class="text-sm font-medium text-on-surface">Market Analysis</p>
+                                            </div>
+                                            <div class="bg-surface-container p-3 rounded-lg">
+                                                <p class="text-xs font-mono text-on-surface-variant mb-1">DATA SOURCES</p>
+                                                <p class="text-sm font-medium text-on-surface">1000+ News Feeds</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Input Area -->
+                        <div class="p-4 border-t border-outline-variant/20">
+                            <div class="flex gap-3">
+                                <input 
+                                    type="text" 
+                                    id="researchInput"
+                                    placeholder="Ask me anything about markets, companies, or trends..." 
+                                    class="flex-1 bg-surface-container-low border border-outline-variant/20 rounded-xl px-4 py-3 font-mono text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary tonal-transition text-on-surface placeholder:text-on-surface-variant/50"
+                                    onkeypress="if(event.key === 'Enter') sendMessage()"
+                                />
+                                <button 
+                                    onclick="sendMessage()"
+                                    class="bg-primary-container text-on-primary-container px-4 py-3 rounded-xl font-bold tonal-transition hover:bg-primary flex items-center gap-2"
+                                >
+                                    <span class="material-symbols-outlined">send</span>
+                                    Analyze
+                                </button>
+                            </div>
+                            <div class="flex items-center gap-4 mt-3 text-xs text-on-surface-variant">
+                                <span>Press Enter to send</span>
+                                <span>\u2022</span>
+                                <span>AI processes real-time data</span>
+                                <span>\u2022</span>
+                                <span>Response time: ~2-5 seconds</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="fixed top-24 right-6 z-50 space-y-2"></div>
+
+    <script src="js/research.js"></script>
+</body>
+</html>

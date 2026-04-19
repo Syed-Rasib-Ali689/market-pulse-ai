@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Intelligence Orbit</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="sidebar glass-panel">
+            <div class="logo-box">
+                <i class="fa-solid fa-chart-pie logo-icon"></i>
+                <h2>Orbit<span class="highlight">MI</span></h2>
+            </div>
+            
+            <nav class="nav-menu">
+                <button class="nav-item active" data-target="dashboard">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </button>
+                <button class="nav-item" data-target="ingest">
+                    <i class="fa-solid fa-cloud-arrow-down"></i>
+                    <span>Ingest Data</span>
+                </button>
+                <button class="nav-item" data-target="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Live Search</span>
+                </button>
+                <button class="nav-item" data-target="trends">
+                    <i class="fa-solid fa-fire"></i>
+                    <span>Trends</span>
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="system-status online">
+                    <span class="status-indicator"></span>
+                    Systems Online
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <h1 id="page-title">Dashboard Overview</h1>
+            </header>
+
+            <!-- Dashboard View -->
+            <section id="dashboard" class="content-view active">
+                <div class="stat-grid" id="summary-grid">
+                    <div class="stat-card glass-panel skeleton"></div>
+                    <div class="stat-card glass-panel skeleton"></div>
+                    <div class="stat-card glass-panel skeleton"></div>
+                    <div class="stat-card glass-panel skeleton"></div>
+                </div>
+
+                <div class="grid-2col mt-4">
+                    <div class="panel glass-panel">
+                        <div class="panel-header">
+                            <h3>Sentiment Distribution</h3>
+                        </div>
+                        <div class="panel-body" id="sentiment-bars">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                    <div class="panel glass-panel">
+                        <div class="panel-header">
+                            <h3>Top AI Topics</h3>
+                        </div>
+                        <div class="panel-body">
+                            <ul class="trend-list" id="dashboard-trends">
+                                <!-- Populated by JS -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Ingestion View -->
+            <section id="ingest" class="content-view">
+                <div class="panel glass-panel ingest-container">
+                    <div class="ingest-header">
+                        <h2>Trigger Data Pipeline</h2>
+                        <p>Initialize web scraping and fetch the latest market intelligence. Optionally focus on a target topic.</p>
+                    </div>
+                    <form id="ingest-form" class="ingest-form">
+                        <div class="form-group">
+                            <label for="topic">Custom Topic (Optional)</label>
+                            <input type="text" id="topic" placeholder="e.g. OpenAI, Nvidia, Blockchain...">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-glow" id="ingest-btn">
+                            <i class="fa-solid fa-satellite-dish"></i> Execute Fetch
+                        </button>
+                    </form>
+                    <div id="ingest-status" class="status-message hidden">
+                        Processing background pipeline...
+                    </div>
+                </div>
+            </section>
+
+            <!-- Live Search View -->
+            <section id="search" class="content-view">
+                <div class="search-bar glass-panel">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="search-input" placeholder="Search the database for articles..." />
+                    <button id="search-submit" class="btn btn-secondary">Search</button>
+                </div>
+                <div class="article-grid" id="article-results">
+                    <!-- Populated by JS -->
+                    <div class="empty-state">Enter a search query to explore insights.</div>
+                </div>
+            </section>
+
+            <!-- Trends View -->
+            <section id="trends" class="content-view">
+                <div class="panel glass-panel">
+                    <div class="panel-header">
+                        <h3>Keywords Intelligence</h3>
+                    </div>
+                    <div class="trend-cloud" id="full-trend-cloud">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+    
+    <script src="/static/app.js"></script>
+</body>
+</html>

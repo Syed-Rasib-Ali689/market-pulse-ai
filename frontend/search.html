@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Search - MarketPulse AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL@20..48,100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        background: "#131318",
+                        surface: "#131318",
+                        "surface-container-lowest": "#0E0E13",
+                        "surface-container-low": "#1B1B20",
+                        "surface-container": "#1F1F25",
+                        "surface-container-high": "#2A2A2F",
+                        "surface-container-highest": "#35343A",
+                        "surface-dim": "#131318",
+                        "surface-bright": "#39383E",
+                        "on-background": "#E4E1E9",
+                        "on-surface": "#E4E1E9",
+                        "on-surface-variant": "#C7C4D7",
+                        "outline": "#908FA0",
+                        "outline-variant": "#464554",
+                        "primary": "#C0C1FF",
+                        "on-primary": "#1000A9",
+                        "primary-container": "#8083FF",
+                        "on-primary-container": "#0D0096",
+                        "secondary": "#D0BCFF",
+                        "on-secondary": "#3C0091",
+                        "secondary-container": "#571BC1",
+                        "on-secondary-container": "#C4ABFF",
+                        "tertiary": "#FFB783",
+                        "on-tertiary": "#4F2500",
+                        "tertiary-container": "#D97721",
+                        "on-tertiary-container": "#452000",
+                        error: "#FFB4AB",
+                        "on-error": "#690005",
+                        "error-container": "#93000A",
+                        "on-error-container": "#FFDAD6",
+                        success: "#10B981",
+                        warning: "#F59E0B"
+                    },
+                    fontFamily: {
+                        sans: ["Inter"],
+                        mono: ["JetBrains Mono"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .glass-panel {
+            background: rgba(31, 31, 37, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(192, 193, 255, 0.1);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #C0C1FF, #FFB783);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .volumetric-card {
+            background: linear-gradient(135deg, rgba(26, 26, 32, 0.8), rgba(42, 42, 47, 0.6));
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(192, 193, 255, 0.1);
+            box-shadow: 
+                0 8px 32px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.05);
+        }
+        
+        .tonal-transition {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .search-highlight {
+            background: linear-gradient(90deg, rgba(192, 193, 255, 0.2), transparent);
+            padding: 0 2px;
+            border-radius: 2px;
+        }
+        
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: rgba(26, 26, 32, 0.3);
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: rgba(192, 193, 255, 0.3);
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(192, 193, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-sans">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-panel">
+        <div class="flex items-center justify-between px-6 py-4">
+            <div class="flex items-center gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-primary-container/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">search</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-on-background">Search</h1>
+                        <p class="text-xs text-on-surface-variant font-mono">Intelligent Article Discovery</p>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-6">
+                <a href="index.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">dashboard</span>
+                    Dashboard
+                </a>
+                <a href="research.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">query_stats</span>
+                    Research
+                </a>
+                <a href="analytics.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">insights</span>
+                    Analytics
+                </a>
+                <a href="#" class="flex items-center gap-2 px-3 py-2 rounded-lg text-primary bg-primary/10 font-medium text-sm tonal-transition">
+                    <span class="material-symbols-outlined text-lg">search</span>
+                    Search
+                </a>
+            </nav>
+            
+            <div class="flex items-center gap-4">
+                <button class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low tonal-transition">
+                    <span class="material-symbols-outlined">settings</span>
+                </button>
+                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-sm text-on-primary">person</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-20 px-6 pb-12 min-h-screen">
+        <div class="max-w-6xl mx-auto">
+            <!-- Search Section -->
+            <section class="mb-8 mt-8">
+                <h1 class="text-4xl font-bold mb-4">
+                    <span class="gradient-text">Intelligent Search</span>
+                </h1>
+                <p class="text-lg text-on-surface-variant mb-8">
+                    Search through millions of articles with AI-powered relevance scoring and sentiment analysis.
+                </p>
+                
+                <!-- Advanced Search Bar -->
+                <div class="volumetric-card p-6 rounded-2xl">
+                    <div class="space-y-4">
+                        <!-- Main Search Input -->
+                        <div class="relative">
+                            <div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+                                <span class="material-symbols-outlined text-primary">search</span>
+                            </div>
+                            <input 
+                                type="text" 
+                                id="searchInput"
+                                placeholder="Search articles, topics, companies..." 
+                                class="w-full bg-surface-container-low border border-outline-variant/20 rounded-xl py-4 pl-14 pr-32 font-mono text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary tonal-transition text-on-surface placeholder:text-on-surface-variant/50"
+                                onkeypress="if(event.key === 'Enter') performSearch()"
+                            />
+                            <div class="absolute inset-y-2 right-2 flex items-center">
+                                <button onclick="performSearch()" class="bg-primary-container text-on-primary-container px-4 py-2 rounded-xl text-xs font-bold tonal-transition hover:bg-primary">
+                                    Search
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Advanced Filters -->
+                        <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                            <select id="categoryFilter" class="bg-surface-container-low border border-outline-variant/20 rounded-lg px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-primary/30">
+                                <option value="">All Categories</option>
+                                <option value="business">Business</option>
+                                <option value="technology">Technology</option>
+                                <option value="science">Science</option>
+                                <option value="health">Health</option>
+                            </select>
+                            
+                            <select id="sentimentFilter" class="bg-surface-container-low border border-outline-variant/20 rounded-lg px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-primary/30">
+                                <option value="">All Sentiments</option>
+                                <option value="positive">Positive</option>
+                                <option value="neutral">Neutral</option>
+                                <option value="negative">Negative</option>
+                            </select>
+                            
+                            <select id="timeFilter" class="bg-surface-container-low border border-outline-variant/20 rounded-lg px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-primary/30">
+                                <option value="">Any Time</option>
+                                <option value="1">Last 24 hours</option>
+                                <option value="7">Last 7 days</option>
+                                <option value="30">Last 30 days</option>
+                            </select>
+                            
+                            <select id="sortBy" class="bg-surface-container-low border border-outline-variant/20 rounded-lg px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-primary/30">
+                                <option value="relevance">Most Relevant</option>
+                                <option value="date">Most Recent</option>
+                                <option value="sentiment">Highest Sentiment</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Search Results -->
+            <section>
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <h2 class="text-xl font-bold text-on-surface">
+                            <span id="resultsCount">0</span> Intelligence Nodes Found
+                        </h2>
+                        <p class="text-sm text-on-surface-variant" id="searchQuery"></p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <button onclick="toggleView()" class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low tonal-transition">
+                            <span class="material-symbols-outlined" id="viewToggle">grid_view</span>
+                        </button>
+                        <button onclick="exportResults()" class="px-3 py-2 rounded-lg bg-primary-container/20 text-primary text-sm font-medium tonal-transition hover:bg-primary-container/30">
+                            Export
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Results Grid -->
+                <div id="searchResults" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Search results will be populated here -->
+                </div>
+
+                <!-- Loading State -->
+                <div id="loadingState" class="hidden">
+                    <div class="text-center py-12">
+                        <div class="inline-flex items-center gap-2 text-primary">
+                            <span class="material-symbols-outlined animate-spin">search</span>
+                            <span class="font-medium">Searching intelligence database...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Empty State -->
+                <div id="emptyState" class="hidden">
+                    <div class="text-center py-12">
+                        <div class="w-16 h-16 rounded-xl bg-surface-container-low flex items-center justify-center mx-auto mb-4">
+                            <span class="material-symbols-outlined text-2xl text-on-surface-variant">search_off</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-on-surface mb-2">No Results Found</h3>
+                        <p class="text-on-surface-variant mb-6">Try adjusting your search terms or filters</p>
+                        <button onclick="clearFilters()" class="px-4 py-2 rounded-xl bg-primary-container text-on-primary-container font-bold text-sm tonal-transition hover:bg-primary">
+                            Clear Filters
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div id="pagination" class="flex items-center justify-center gap-2 mt-8">
+                    <!-- Pagination will be populated here -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="fixed top-24 right-6 z-50 space-y-2"></div>
+
+    <script src="js/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backend Connection Test</title>
+    <style>
+        body {
+            font-family: 'JetBrains Mono', monospace;
+            background: #131318;
+            color: #E4E1E9;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .test-box {
+            background: #1F1F25;
+            border: 1px solid #464554;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .success { color: #10B981; }
+        .error { color: #FFB4AB; }
+        .info { color: #C0C1FF; }
+        button {
+            background: #8083FF;
+            color: #0D0096;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: bold;
+        }
+        button:hover { background: #C0C1FF; }
+        #results { white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+    <h1>Backend Connection Test</h1>
+    
+    <div class="test-box">
+        <h2>Test Configuration</h2>
+        <p><strong>Backend URL:</strong> http://localhost:8000</p>
+        <p><strong>Frontend URL:</strong> http://localhost:3000</p>
+        <button onclick="testConnection()">Test Backend Connection</button>
+        <button onclick="testAllEndpoints()">Test All Endpoints</button>
+    </div>
+
+    <div class="test-box">
+        <h2>Test Results</h2>
+        <div id="results">Click "Test Backend Connection" to start...</div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:8000';
+        const results = document.getElementById('results');
+
+        function log(message, type = 'info') {
+            const timestamp = new Date().toLocaleTimeString();
+            const className = type;
+            results.innerHTML += `<span class="${className}">[${timestamp}] ${message}</span>\n`;
+            results.scrollTop = results.scrollHeight;
+        }
+
+        async function testConnection() {
+            results.innerHTML = '';
+            log('Starting backend connection test...', 'info');
+            
+            try {
+                log('Testing health endpoint...', 'info');
+                const response = await fetch(API_BASE + '/health');
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    log(`Health check successful: ${JSON.stringify(data)}`, 'success');
+                    log('Backend is running and accessible!', 'success');
+                } else {
+                    log(`Health check failed: HTTP ${response.status}`, 'error');
+                }
+            } catch (error) {
+                log(`Connection failed: ${error.message}`, 'error');
+                log('Possible causes:', 'info');
+                log('1. Backend server is not running on localhost:8000', 'info');
+                log('2. CORS is not properly configured', 'info');
+                log('3. Network/firewall issues', 'info');
+            }
+        }
+
+        async function testAllEndpoints() {
+            results.innerHTML = '';
+            log('Testing all backend endpoints...', 'info');
+            
+            const endpoints = [
+                '/health',
+                '/analytics/summary',
+                '/trends?days=7&limit=5',
+                '/insights'
+            ];
+
+            for (const endpoint of endpoints) {
+                try {
+                    log(`Testing ${endpoint}...`, 'info');
+                    const response = await fetch(API_BASE + endpoint);
+                    
+                    if (response.ok) {
+                        const data = await response.json();
+                        log(`SUCCESS: ${endpoint} - Status ${response.status}`, 'success');
+                        if (endpoint === '/health') {
+                            log(`Response: ${JSON.stringify(data)}`, 'info');
+                        } else {
+                            log(`Response type: ${Array.isArray(data) ? 'Array' : typeof data}`, 'info');
+                            if (Array.isArray(data)) {
+                                log(`Array length: ${data.length}`, 'info');
+                            } else if (typeof data === 'object') {
+                                log(`Object keys: ${Object.keys(data).join(', ')}`, 'info');
+                            }
+                        }
+                    } else {
+                        log(`FAILED: ${endpoint} - Status ${response.status}`, 'error');
+                    }
+                } catch (error) {
+                    log(`ERROR: ${endpoint} - ${error.message}`, 'error');
+                }
+                log('---', 'info');
+            }
+            
+            log('Endpoint testing complete!', 'success');
+        }
+
+        // Auto-test on page load
+        window.addEventListener('load', () => {
+            setTimeout(testConnection, 500);
+        });
+    </script>
+</body>
+</html>
